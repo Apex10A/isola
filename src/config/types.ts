@@ -5,6 +5,6 @@ export type Photo = {
   src: string | null;
   /** Always required, also for placeholders. */
   alt: string;
-  /** Colour of the placeholder block while src is null. */
-  tone: PlaceholderTone;
+  /** Colour of the placeholder block while src is null (default "slot"). */
+  tone?: PlaceholderTone;
 };
