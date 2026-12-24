@@ -1,0 +1,23 @@
+{
+  "$comment": "Photo pipeline. Put originals in photos/source, list them under sources (with their licence and credit), then list each cropped output under photos. Crops are fractions of the source: [left, top, width, height]. Run `npm run photos`. Outputs go to public/images and src/config/photo-data.json.",
+  "sources": {
+    "gemini-hero-graded.jpg": {
+      "title": "Hero portrait (stand-in)",
+      "author": "AI-generated with Google Gemini, backdrop colour-graded",
+      "license": "AI-generated",
+      "url": ""
+    }
+  },
+  "photos": [
+    {
+      "out": "hero-print",
+      "source": "gemini-hero-graded.jpg",
+      "crop": [
+        0.105,
+        0,
+        0.45,
+        1
+      ]
+    }
+  ]
+}

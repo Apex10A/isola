@@ -1,0 +1,13 @@
+{
+  "/images/hero-print.webp": {
+    "width": 605,
+    "height": 756,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoMAA8AA4BaJagCdAEVvMBl1UgAAP7mWeDBI3FK5CghOFk8daecCOx1jSOWnWAFMA9rvrSAeK8tvo5g902jtakAJO3xY4UvghKtHBiz6x2LmgAA",
+    "credit": {
+      "title": "Hero portrait (stand-in)",
+      "author": "AI-generated with Google Gemini, backdrop colour-graded",
+      "license": "AI-generated",
+      "url": ""
+    }
+  }
+}
