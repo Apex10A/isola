@@ -3,8 +3,8 @@
  *
  * - price: a number in Naira, or null to show "[PRICE]".
  * - photos: `src` is a path under /public/images, built by `npm run photos` from
- *   photos/manifest.json. null shows a labelled photo slot until the owner's photos
- *   arrive. `alt` is always required and describes what the photo actually shows.
+ *   photos/manifest.json. For now they are licensed stand-ins from Wikimedia Commons
+ *   (see /credits), not ISOLA pieces; null shows a labelled photo slot. `alt` is always required and describes what the photo actually shows.
  * - sizes: groups of ready sizes (from the Size guide highlight in brand.ts). Every
  *   piece offers both women's and men's sizes for now; confirm per piece with the owner.
  *   "Custom measurements" is always offered on top of these.
@@ -42,11 +42,11 @@ export const pieces: Piece[] = [
     fabricLine: "Ankara with Aso-oke pockets",
     price: null,
     photos: [
-      { src: null, alt: "Shirt dress photo", tone: "slot" },
-      { src: null, alt: "Shirt dress, detail photo", tone: "slot" },
-      { src: null, alt: "Shirt dress, back photo", tone: "slot" },
+      { src: "/images/shirt-dress.webp", alt: "Long-sleeved maxi dress in a purple, yellow and red Ankara print on a shop mannequin" },
+      { src: "/images/shirt-dress-detail.webp", alt: "Close-up of the smocked bodice and print of the maxi dress" },
+      { src: "/images/fabric-blue-waxprint.webp", alt: "Wax print close-up: blue loops on a mustard and brown pattern" },
     ],
-    fabricPhoto: { src: null, alt: "Ankara with Aso-oke pockets, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-blue-waxprint.webp", alt: "Wax print close-up: blue loops on a mustard and brown pattern" },
     sizes: READY_SIZES,
     fabrics: ["Ankara with Aso-oke pockets"],
   },
@@ -57,11 +57,11 @@ export const pieces: Piece[] = [
     fabricLine: "Printed cotton with a fringed hem",
     price: null,
     photos: [
-      { src: null, alt: "Wide-leg trousers photo", tone: "slot" },
-      { src: null, alt: "Wide-leg trousers, detail photo", tone: "slot" },
-      { src: null, alt: "Wide-leg trousers, back photo", tone: "slot" },
+      { src: "/images/wide-leg-trousers.webp", alt: "Wide-leg trousers in a dark teal print with an orange printed top, shown on a runway" },
+      { src: "/images/wide-leg-trousers-detail.webp", alt: "Close-up of the wide teal print trouser legs" },
+      { src: "/images/fabric-adire.webp", alt: "A tall stack of folded adire fabrics in orange, blue and green" },
     ],
-    fabricPhoto: { src: null, alt: "Printed cotton with a fringed hem, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-adire.webp", alt: "A tall stack of folded adire fabrics in orange, blue and green" },
     sizes: READY_SIZES,
     fabrics: ["Printed cotton"],
   },
@@ -72,11 +72,11 @@ export const pieces: Piece[] = [
     fabricLine: "Cowrie print, fits all body sizes",
     price: null,
     photos: [
-      { src: null, alt: "Pinafore dress photo", tone: "slot" },
-      { src: null, alt: "Pinafore dress, detail photo", tone: "slot" },
-      { src: null, alt: "Pinafore dress, back photo", tone: "slot" },
+      { src: "/images/pinafore-dress.webp", alt: "Sleeveless mustard and black print dress with a full skirt on a shop mannequin" },
+      { src: "/images/pinafore-dress-detail.webp", alt: "Close-up of the mustard and black print and the gathered waist" },
+      { src: "/images/fabric-flower-rolls.webp", alt: "Rolls of wax print with orange and green flower motifs" },
     ],
-    fabricPhoto: { src: null, alt: "Cowrie print, fits all body sizes, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-flower-rolls.webp", alt: "Rolls of wax print with orange and green flower motifs" },
     sizes: READY_SIZES,
     fabrics: ["Cowrie print"],
   },
@@ -87,11 +87,11 @@ export const pieces: Piece[] = [
     fabricLine: "Black and white print, unisex",
     price: null,
     photos: [
-      { src: null, alt: "Two-piece set photo", tone: "slot" },
-      { src: null, alt: "Two-piece set, detail photo", tone: "slot" },
-      { src: null, alt: "Two-piece set, back photo", tone: "slot" },
+      { src: "/images/two-piece-set.webp", alt: "Fuchsia print top with a tie waist over black trousers on a shop mannequin" },
+      { src: "/images/two-piece-set-detail.webp", alt: "Close-up of the fuchsia print top and its tie waist" },
+      { src: "/images/fabric-patchwork.webp", alt: "Strips of different wax prints sewn side by side" },
     ],
-    fabricPhoto: { src: null, alt: "Black and white print, unisex, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-patchwork.webp", alt: "Strips of different wax prints sewn side by side" },
     sizes: READY_SIZES,
     fabrics: ["Black and white print"],
   },
@@ -102,11 +102,11 @@ export const pieces: Piece[] = [
     fabricLine: "Blue Ankara with beaded trim",
     price: null,
     photos: [
-      { src: null, alt: "Top and trouser set photo", tone: "slot" },
-      { src: null, alt: "Top and trouser set, detail photo", tone: "slot" },
-      { src: null, alt: "Top and trouser set, back photo", tone: "slot" },
+      { src: "/images/top-trouser-set.webp", alt: "Matching top and trousers in a pink and blue flower print, worn on a runway" },
+      { src: "/images/top-trouser-set-detail.webp", alt: "Close-up of the pink and blue flower print trousers" },
+      { src: "/images/fabric-blue-reams.webp", alt: "Folded reams of bright blue, yellow and red wax print" },
     ],
-    fabricPhoto: { src: null, alt: "Blue Ankara with beaded trim, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-blue-reams.webp", alt: "Folded reams of bright blue, yellow and red wax print" },
     sizes: READY_SIZES,
     fabrics: ["Blue Ankara with beaded trim"],
   },
@@ -117,11 +117,11 @@ export const pieces: Piece[] = [
     fabricLine: "Bold print, relaxed fit",
     price: null,
     photos: [
-      { src: null, alt: "Short-sleeve shirt photo", tone: "slot" },
-      { src: null, alt: "Short-sleeve shirt, detail photo", tone: "slot" },
-      { src: null, alt: "Short-sleeve shirt, back photo", tone: "slot" },
+      { src: "/images/short-sleeve-shirt.webp", alt: "Button-up shirt in a blue, cream and olive wax print" },
+      { src: "/images/short-sleeve-shirt-detail.webp", alt: "Close-up of the shirt front, buttons and print" },
+      { src: "/images/fabric-stack.webp", alt: "A pile of folded wax prints in yellow, blue and red" },
     ],
-    fabricPhoto: { src: null, alt: "Bold print, relaxed fit, close-up photo", tone: "swatch" },
+    fabricPhoto: { src: "/images/fabric-stack.webp", alt: "A pile of folded wax prints in yellow, blue and red" },
     sizes: READY_SIZES,
     fabrics: ["Bold print"],
   },

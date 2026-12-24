@@ -57,9 +57,10 @@ export function Photo({ photo, className = "", sizes, preload = false, imgClassN
     );
   }
 
+  const tone = photo.tone ?? "slot";
   return (
-    <div role="img" aria-label={photo.alt} className={`relative overflow-hidden ${toneClass[photo.tone]} ${className}`}>
-      {labelled.includes(photo.tone) ? (
+    <div role="img" aria-label={photo.alt} className={`relative overflow-hidden ${toneClass[tone]} ${className}`}>
+      {labelled.includes(tone) ? (
         <span aria-hidden="true" className="absolute inset-0 flex items-center justify-center p-4 text-center text-[13px] leading-snug">
           {photo.alt}
         </span>

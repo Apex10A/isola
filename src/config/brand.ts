@@ -43,7 +43,7 @@ export const brand = {
     "ISOLA makes African everyday wear to order: unisex pieces, custom sizing, shipped nationwide.",
 
   /** Shown in the thin strip at the top. Set to "" when the store goes live. */
-  conceptNotice: "Concept preview made for ISOLA, not a live store. Photos are placeholders; the hero portrait is AI-generated.",
+  conceptNotice: "Concept preview made for ISOLA, not a live store. Photos are licensed stand-ins, not ISOLA pieces; the hero portrait is AI-generated.",
 
   contact: {
     instagramHandle: "isola.ng",
@@ -94,11 +94,11 @@ export const brand = {
     headingItalic: "wardrobe?",
     body: "Send us the fabric you have been saving and we will turn it into something you will actually wear. [YARDAGE NEEDED PER PIECE]",
     cta: "Send us your fabric",
-    /** Three pinked swatches, photo slots until the owner's photos arrive. */
+    /** Three pinked swatches (licensed stand-in photos until the owner's arrive). */
     swatches: [
-      { caption: "your fabric", photo: { src: null, alt: "Fabric swatch photo", tone: "swatch" } },
-      { caption: "becomes this", photo: { src: null, alt: "Finished piece photo", tone: "swatch" } },
-      { caption: "cut and pinned", photo: { src: null, alt: "Cutting table photo", tone: "swatch" } },
+      { caption: "your fabric", photo: { src: "/images/swatch-your-fabric.webp", alt: "Wax print with orange flower motifs on green stripes" } },
+      { caption: "becomes this", photo: { src: "/images/swatch-becomes-this.webp", alt: "Front of a finished wax-print shirt with dark buttons" } },
+      { caption: "cut and pinned", photo: { src: "/images/swatch-cut-and-pinned.webp", alt: "Ankara fabric under the needle of a sewing machine" } },
     ] satisfies { caption: string; photo: Photo }[],
   },
 

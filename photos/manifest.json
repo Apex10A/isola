@@ -6,6 +6,78 @@
       "author": "AI-generated with Google Gemini, backdrop colour-graded",
       "license": "AI-generated",
       "url": ""
+    },
+    "kenya-print-maxi-dress.jpg": {
+      "title": "Style de vêtements africains, Kenya",
+      "author": "Cactus0625",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Style_de_v%C3%AAtements_africains,_Kenya.jpg"
+    },
+    "mannequins-print-dresses.jpg": {
+      "title": "Style de vêtements africains, Kenya (28961)",
+      "author": "Cactus0625",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Style_de_v%C3%AAtements_africains,_Kenya_(28961).jpg"
+    },
+    "waxprint-shirt.jpg": {
+      "title": "African-Waxprint-in-Western-Style-Shirts-2",
+      "author": "Dr. Schorsch",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:African-Waxprint-in-Western-Style-Shirts-2.jpg"
+    },
+    "runway-wide-trousers.jpg": {
+      "title": "A lady dressed in an elegant adire fabric design with a touch of drum designs on it",
+      "author": "Tunde Akangbe",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_lady_dressed_in_an_elegant_adire_fabric_design_with_a_touch_of_drum_designs_on_it.jpg"
+    },
+    "runway-print-set.jpg": {
+      "title": "A man dressed in an elegant adire fabric design walks with grace 2",
+      "author": "Tunde Akangbe",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:A_man_dressed_in_an_elegant_adire_fabric_design_walks_with_grace_2.jpg"
+    },
+    "waxprint-closeup-blue.jpg": {
+      "title": "Aban nkaba",
+      "author": "Naa2Darkoa",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Aban_nkaba.jpg"
+    },
+    "waxprint-rolls-flowers.jpg": {
+      "title": "Obaa pa",
+      "author": "Naa2Darkoa",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Obaa_pa.jpg"
+    },
+    "waxprint-reams-lome.jpg": {
+      "title": "Bold Textile Designs (30058611684)",
+      "author": "Andrew Moore from Johannesburg, South Africa",
+      "license": "CC BY-SA 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Bold_Textile_Designs_(30058611684).jpg"
+    },
+    "waxprint-patchwork.jpg": {
+      "title": "Vibrant patterned African prints",
+      "author": "Salam012",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Vibrant_patterned_African_prints.jpg"
+    },
+    "waxprint-stack-vendor.jpg": {
+      "title": "PeaceCorpsUganda-Arua",
+      "author": "Virginia Wanjiru",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:PeaceCorpsUganda-Arua.jpg"
+    },
+    "adire-stack.jpg": {
+      "title": "Stack of Adire , a local Fabric from Abeoukuta",
+      "author": "Olaniyan Olushola",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Stack_of_Adire_,_a_local_Fabric_from_Abeoukuta.JPG"
+    },
+    "ankara-under-machine.jpg": {
+      "title": "Sewing a new cloth with the Ankara fabric 2",
+      "author": "Kambai Akau",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Sewing_a_new_cloth_with_the_Ankara_fabric_2.jpg"
     }
   },
   "photos": [
@@ -17,6 +89,216 @@
         0,
         0.45,
         1
+      ]
+    },
+    {
+      "out": "shirt-dress",
+      "source": "kenya-print-maxi-dress.jpg",
+      "crop": [
+        0.02,
+        0.18,
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "out": "shirt-dress-detail",
+      "source": "kenya-print-maxi-dress.jpg",
+      "crop": [
+        0.27,
+        0.35,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "out": "wide-leg-trousers",
+      "source": "runway-wide-trousers.jpg",
+      "crop": [
+        0.4,
+        0.36,
+        0.6,
+        0.533
+      ]
+    },
+    {
+      "out": "wide-leg-trousers-detail",
+      "source": "runway-wide-trousers.jpg",
+      "crop": [
+        0.5,
+        0.6,
+        0.4,
+        0.356
+      ]
+    },
+    {
+      "out": "pinafore-dress",
+      "source": "mannequins-print-dresses.jpg",
+      "crop": [
+        0.15,
+        0.3,
+        0.42,
+        0.42
+      ]
+    },
+    {
+      "out": "pinafore-dress-detail",
+      "source": "mannequins-print-dresses.jpg",
+      "crop": [
+        0.2,
+        0.36,
+        0.32,
+        0.32
+      ]
+    },
+    {
+      "out": "two-piece-set",
+      "source": "mannequins-print-dresses.jpg",
+      "crop": [
+        0.6,
+        0.28,
+        0.4,
+        0.4
+      ]
+    },
+    {
+      "out": "two-piece-set-detail",
+      "source": "mannequins-print-dresses.jpg",
+      "crop": [
+        0.66,
+        0.36,
+        0.3,
+        0.3
+      ]
+    },
+    {
+      "out": "top-trouser-set",
+      "source": "runway-print-set.jpg",
+      "crop": [
+        0.12,
+        0.33,
+        0.506,
+        0.45
+      ]
+    },
+    {
+      "out": "top-trouser-set-detail",
+      "source": "runway-print-set.jpg",
+      "crop": [
+        0.25,
+        0.6,
+        0.3,
+        0.267
+      ]
+    },
+    {
+      "out": "short-sleeve-shirt",
+      "source": "waxprint-shirt.jpg",
+      "crop": [
+        0,
+        0.028,
+        1,
+        0.972
+      ]
+    },
+    {
+      "out": "short-sleeve-shirt-detail",
+      "source": "waxprint-shirt.jpg",
+      "crop": [
+        0.25,
+        0.25,
+        0.5,
+        0.486
+      ]
+    },
+    {
+      "out": "fabric-blue-waxprint",
+      "source": "waxprint-closeup-blue.jpg",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.466
+      ]
+    },
+    {
+      "out": "fabric-adire",
+      "source": "adire-stack.jpg",
+      "crop": [
+        0.2,
+        0,
+        0.67,
+        1
+      ]
+    },
+    {
+      "out": "fabric-flower-rolls",
+      "source": "waxprint-rolls-flowers.jpg",
+      "crop": [
+        0,
+        0.25,
+        1,
+        0.75
+      ]
+    },
+    {
+      "out": "fabric-patchwork",
+      "source": "waxprint-patchwork.jpg",
+      "crop": [
+        0,
+        0.2,
+        1,
+        0.75
+      ]
+    },
+    {
+      "out": "fabric-blue-reams",
+      "source": "waxprint-reams-lome.jpg",
+      "crop": [
+        0,
+        0.15,
+        1,
+        0.667
+      ]
+    },
+    {
+      "out": "fabric-stack",
+      "source": "waxprint-stack-vendor.jpg",
+      "crop": [
+        0,
+        0.3,
+        1,
+        0.7
+      ]
+    },
+    {
+      "out": "swatch-your-fabric",
+      "source": "waxprint-rolls-flowers.jpg",
+      "crop": [
+        0.3,
+        0.35,
+        0.45,
+        0.3375
+      ]
+    },
+    {
+      "out": "swatch-becomes-this",
+      "source": "waxprint-shirt.jpg",
+      "crop": [
+        0.2,
+        0.3,
+        0.6,
+        0.437
+      ]
+    },
+    {
+      "out": "swatch-cut-and-pinned",
+      "source": "ankara-under-machine.jpg",
+      "crop": [
+        0.5,
+        0.3,
+        0.5,
+        0.75
       ]
     }
   ]
